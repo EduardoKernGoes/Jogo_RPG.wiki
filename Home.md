@@ -13,9 +13,9 @@ Força: atributo que irá influenciar muitas coisas no jogo, como por exemplo o 
 
 Poder: atributo que vai decidir o dano que o personagem irá dar com uma habilidade mágica ou feitiço, irá influenciar também sua chance de conjurar magias e feitiços, e algumas outras jogabilidades. Todos jogadores vão começar com um quantidade de poder padrão, exceto certas classes, que podem ter ter certas modificações.
 
-Armadura: atributo que vai ajudar o personagem a se defender de ataques físicos (ataques com base na força/dano), a armadura do personagem vai bloquear uma porcentagem do dano inimigo (calculo para evitar 100% de redução de dano: Redução de Dano = Armadura / (Armadura + Constante))
+Armadura: atributo que vai ajudar o personagem a se defender de ataques físicos (ataques com base na força/dano), a armadura do personagem vai bloquear uma porcentagem do dano inimigo (calculo feito para evitar 100% de redução de dano: Redução de Dano = Armadura / (Armadura + Constante), constante sendo um número inteiro positivo)
 
-MR(resistencia_magica): atribu
+MR(resistencia_magica): atributo que vai ajudar o personagem a se defender de ataques mágicos (ataques com base no poder ou sendo feitos com poções, mágias...), o MR do personagem vai bloquear uma porcentagem do dano mágico do inimigo (calculo feito para evitar 100% de redução de dano: Redução de Dano = MR/ (MR + Constante), constante sendo um número inteiro positivo)
 
 ## ATRIBUTOS BASE
 
