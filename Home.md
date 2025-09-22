@@ -18,6 +18,12 @@ Armadura: atributo que vai ajudar o personagem a se defender de ataques físicos
 MR(resistencia_magica): atributo que vai ajudar o personagem a se defender de ataques mágicos (ataques com base no poder ou sendo feitos com poções, mágias...), o MR do personagem vai bloquear uma porcentagem do dano mágico do inimigo (calculo feito para evitar 100% de redução de dano: Redução de Dano = MR/ (MR + Constante), constante sendo um número inteiro positivo)
 
 ## ATRIBUTOS BASE
+Vida: 100
+Mana: 100
+Força: 10
+Poder:
+Armadura:
+MR:
 
 ## ATRIBUTOS BÔNUS
 
